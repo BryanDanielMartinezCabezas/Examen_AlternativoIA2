@@ -1,0 +1,23 @@
+# Entorno Virtual de Python (¡IMPRESCINDIBLE IGNORAR!)
+.venv/
+venv/
+env/
+*.pyc
+
+# Archivos de Jupyter/IPython Notebooks
+# Archivos de checkpoints que se crean mientras trabajas en un notebook.
+.ipynb_checkpoints/
+
+# Archivos de logs y datos temporales
+*.log
+tmp/
+__pycache__/
+
+# Opcional: Ignorar datasets grandes. 
+# Solo ignora esto si el dataset es muy grande y no quieres subirlo a GitHub.
+# Si tu dataset es pequeño y es necesario para ejecutar los notebooks, déjalo comentado.
+# data/
+
+# Archivos específicos de Sistemas Operativos / IDEs
+.DS_Store
+.vscode/
